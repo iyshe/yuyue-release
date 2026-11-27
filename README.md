@@ -2,7 +2,7 @@
 
 下载链接：
 
-https://my.feishu.cn/file/AhgMbeElooQbC2xdU9ocyqPYnBe
+https://my.feishu.cn/drive/folder/RNtgfB98rljRczdnYN1cbwvrnPb
 
 https://mixiao.cc/updates/yuyue/windows/%E9%B1%BC%E6%82%A6-setup.exe
 
